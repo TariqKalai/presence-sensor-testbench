@@ -1,0 +1,10 @@
+
+.pio/
+.vscode/
+.cache/
+.dummy
+compile_commands.json
+.venv/
+__pycache__/
+.DS_Store
+Thumbs.db
